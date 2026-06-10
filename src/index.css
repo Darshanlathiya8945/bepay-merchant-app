@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+@import './styles/design-tokens.css';
+@import 'tailwindcss';
+@import 'react-toastify/dist/ReactToastify.css';
+
+@theme {
+  --font-sans: var(--bepay-font-family);
+
+  --color-bepay-app: var(--bepay-bg-app);
+  --color-bepay-sidebar: var(--bepay-bg-sidebar);
+  --color-bepay-sidebar-active: var(--bepay-bg-sidebar-active);
+  --color-bepay-panel: var(--bepay-bg-panel);
+  --color-bepay-muted: var(--bepay-bg-muted);
+  --color-bepay-subtle: var(--bepay-bg-subtle);
+  --color-bepay-card-dark: var(--bepay-bg-card-dark);
+
+  --color-bepay-text: var(--bepay-text-primary);
+  --color-bepay-text-secondary: var(--bepay-text-secondary);
+  --color-bepay-text-muted: var(--bepay-text-muted);
+  --color-bepay-text-subtle: var(--bepay-text-subtle);
+  --color-bepay-text-inverse: var(--bepay-text-inverse);
+  --color-bepay-text-on-dark-muted: var(--bepay-text-on-dark-muted);
+
+  --color-bepay-border: var(--bepay-border);
+  --color-bepay-border-subtle: var(--bepay-border-subtle);
+  --color-bepay-border-dark: var(--bepay-border-dark);
+
+  --color-bepay-success: var(--bepay-success);
+  --color-bepay-success-dark: var(--bepay-success-dark);
+  --color-bepay-error: var(--bepay-error);
+  --color-bepay-warning: var(--bepay-warning);
+
+  --radius-bepay-panel: var(--bepay-radius-xl);
+  --radius-bepay-card: var(--bepay-radius-3xl);
+  --radius-bepay-input: var(--bepay-radius-lg);
+  --radius-bepay-button: var(--bepay-radius-md);
+  --radius-bepay-pill: var(--bepay-radius-pill);
+}
+
+@layer base {
+  html {
+    @apply antialiased;
+    font-family: var(--bepay-font-family);
+  }
+
+  body {
+    @apply min-h-screen bg-bepay-app text-bepay-text;
+    font-family: var(--bepay-font-family);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--bepay-success);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .bepay-panel {
+    @apply rounded-bepay-panel bg-bepay-panel shadow-[var(--bepay-shadow-panel)];
+  }
+
+  .bepay-page-title {
+    @apply text-xl font-semibold text-bepay-text-inverse;
+  }
+
+  .bepay-section-title {
+    @apply text-xl font-semibold text-bepay-text;
+  }
+
+  .bepay-toast-container {
+    width: auto !important;
+    max-width: 22rem;
+  }
+
+  .bepay-toast {
+    font-family: var(--bepay-font-family) !important;
+    border-radius: var(--bepay-radius-lg) !important;
+    box-shadow: var(--bepay-shadow-panel) !important;
+    min-height: 3rem;
+  }
+
+  .Toastify__toast--success.bepay-toast {
+    background: var(--bepay-success) !important;
+  }
+
+  .Toastify__toast--error.bepay-toast {
+    background: var(--bepay-error) !important;
+  }
+
+  .Toastify__toast--info.bepay-toast {
+    background: var(--bepay-text-secondary) !important;
+  }
+}

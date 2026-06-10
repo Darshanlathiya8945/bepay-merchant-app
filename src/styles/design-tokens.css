@@ -1,0 +1,85 @@
+/**
+ * BePay Merchant Design Tokens
+ * Extracted from Figma nodes: 465:8370, 468:1616, 520:28259, 578:16117
+ */
+
+:root {
+  /* Backgrounds */
+  --bepay-bg-app: #080808;
+  --bepay-bg-sidebar: #212121;
+  --bepay-bg-sidebar-active: #3a3a3a;
+  --bepay-bg-panel: #ffffff;
+  --bepay-bg-muted: #f0f0f0;
+  --bepay-bg-subtle: #e6e6e6;
+  --bepay-bg-card-dark: #404253;
+  --bepay-bg-customer: #080808;
+
+  /* Text */
+  --bepay-text-primary: #080808;
+  --bepay-text-secondary: #212121;
+  --bepay-text-muted: #848484;
+  --bepay-text-subtle: #b5b5b5;
+  --bepay-text-disabled: #9c9c9c;
+  --bepay-text-inverse: #ffffff;
+  --bepay-text-on-dark-muted: #cecece;
+
+  /* Borders */
+  --bepay-border: #b5b5b5;
+  --bepay-border-subtle: #e6e6e6;
+  --bepay-border-dark: #3a3a3a;
+  --bepay-border-input: #848484;
+
+  /* Status */
+  --bepay-success: #37804f;
+  --bepay-success-dark: #0e7630;
+  --bepay-error: #ff8585;
+  --bepay-warning: #ffcd38;
+  --bepay-info: #525252;
+
+  /* Typography */
+  --bepay-font-family: 'Montserrat', system-ui, sans-serif;
+  --bepay-font-size-xs: 12px;
+  --bepay-font-size-sm: 14px;
+  --bepay-font-size-base: 16px;
+  --bepay-font-size-lg: 18px;
+  --bepay-font-size-xl: 20px;
+  --bepay-font-size-2xl: 26px;
+  --bepay-font-size-hero: 60px;
+
+  --bepay-font-weight-normal: 400;
+  --bepay-font-weight-medium: 500;
+  --bepay-font-weight-semibold: 600;
+  --bepay-font-weight-bold: 700;
+
+  /* Spacing scale (from Figma auto-layout gaps) */
+  --bepay-space-1: 4px;
+  --bepay-space-2: 6px;
+  --bepay-space-3: 8px;
+  --bepay-space-4: 10px;
+  --bepay-space-5: 12px;
+  --bepay-space-6: 14px;
+  --bepay-space-7: 16px;
+  --bepay-space-8: 20px;
+  --bepay-space-9: 24px;
+  --bepay-space-10: 30px;
+  --bepay-space-11: 32px;
+  --bepay-space-12: 40px;
+  --bepay-space-13: 44px;
+
+  /* Border radius */
+  --bepay-radius-sm: 6px;
+  --bepay-radius-md: 10px;
+  --bepay-radius-lg: 14px;
+  --bepay-radius-xl: 18px;
+  --bepay-radius-2xl: 20px;
+  --bepay-radius-3xl: 24px;
+  --bepay-radius-pill: 100px;
+
+  /* Shadows */
+  --bepay-shadow-panel: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --bepay-shadow-card: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+  /* Layout */
+  --bepay-sidebar-width: 201px;
+  --bepay-content-max-width: 1304px;
+}
